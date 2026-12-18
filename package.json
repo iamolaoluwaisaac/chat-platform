@@ -1,0 +1,14 @@
+{
+  "name": "chat-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev -w apps/api",
+    "build:api": "npm run build -w apps/api",
+    "start:api": "npm run start:prod -w apps/api"
+  }
+}
